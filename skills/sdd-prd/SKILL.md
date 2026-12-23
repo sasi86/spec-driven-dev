@@ -13,8 +13,8 @@ Turn an agreed project idea document into a rigorous, strictly sourced, traceabl
 1. **Locate the source file:** Read `docs/project-idea.md` and nothing else as a source of requirements. Reading only the agreed idea file prevents unconfirmed brainstorm notes, existing code, or assumptions from leaking into the PRD.
    - If `docs/project-idea.md` does not exist (and the user did not specify another path), stop and ask the user which file to use and where it is located.
 2. **Check "Open questions":** Inspect the `Open questions` section in the source file.
-   - If any unresolved questions remain (such as bullet points, unchecked `- [ ]` items, or `TBD` entries), stop, list them for the user, and do **not** write the PRD.
-   - Treat an empty section, `None`, `N/A`, or fully checked-off (`- [x]`) items with recorded answers as resolved.
+   - Continue only when the section contains exactly `None` (case-insensitive, with an optional trailing period), matching `validate_project_idea.py` and its `READY_FOR_PRD` contract.
+   - Treat every other form—including an empty section, `N/A`, bullet points, checked or unchecked task items, and `TBD` entries—as unresolved. Stop, list the content for the user, and do **not** write the PRD; update the source section to `None` after the questions are actually resolved.
 3. **Check for an existing PRD:** If `docs/prd.md` already exists, ask the user before overwriting it, and offer the alternative of saving to a new versioned filename (e.g., `docs/prd-v2.md`, or the next available `vN`). When evolving an existing PRD to `v2+`, read the prior PRD solely to keep shipped `FR-#` / `NFR-#` IDs intact (never as a substitute for the approved source idea file).
 4. **Load authoring guide:** Read `references/prd-guide.md` for fluff vs. testable examples, anti-weeds altitude rules, `US-#`/`FR-#`/`NFR-#`/`M#` traceability rules, and the non-happy-path state checklist.
 

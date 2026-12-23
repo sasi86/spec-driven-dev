@@ -32,8 +32,14 @@ A validated `docs/project-idea.md` following the 11-section [project-idea templa
 python <plugin-dir>/skills/sdd-discover/scripts/validate_project_idea.py docs/project-idea.md
 ```
 
-- **`READY_FOR_PRD`:** All 11 sections are present in order, zero placeholders remain, and `## 11. Open questions` is `None`. Ready for [`/sdd-prd`](sdd-prd.md).
-- **`BLOCKED_BY_OPEN_QUESTIONS`:** Unresolved questions remain; resolve them before generating a PRD.
+The validator reports one of these six `gate_status` values (independently of the overall `PASS`/`FAIL` result):
+
+- **`READY_FOR_PRD`:** `## 11. Open questions` contains only `None` (an optional trailing period and any letter case are accepted). When the rest of the document is valid, it is ready for [`/sdd-prd`](sdd-prd.md).
+- **`BLOCKED_BY_OPEN_QUESTIONS`:** The Open questions section contains unresolved content.
+- **`MISSING_FILE`:** The requested project-idea file does not exist.
+- **`EMPTY_FILE`:** The requested project-idea file exists but is empty.
+- **`INVALID_OPEN_QUESTIONS`:** The Open questions section exists but has no content; write `None` or list unresolved items.
+- **`UNKNOWN`:** The validator could not find `## 11. Open questions` (and reports the missing required section as a validation error).
 
 ## Examples
 
