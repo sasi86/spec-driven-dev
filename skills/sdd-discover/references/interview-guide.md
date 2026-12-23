@@ -12,7 +12,7 @@ Always honor the style the user selected at the start:
 - **Open-ended:**
   > Walk me through how your team handles this today from start to finish—where do things slow down or break most often?
 - **Hybrid:**
-  > Use **Open-ended** for Areas 1–3 (problem, users, as-is vs. to-be process), then switch to **With recommendations** for Areas 4–10 (scope, non-goals, scale, privacy, compliance, integrations, metrics).
+  > Use **Open-ended** for Areas 1–3 (problem, users, as-is vs. to-be process), then switch to **With recommendations** for Areas 4–11 (scope, non-goals, scale, privacy, compliance, integrations, metrics, assumptions, risks, and constraints).
 
 ## 2. Core Areas & Probing Questions
 
@@ -27,6 +27,18 @@ Always honor the style the user selected at the start:
 9. **Integrations & dependencies:** What existing tools, auth providers, or APIs must this connect to?
 10. **Success metrics:** How will you measure success 30–90 days after launch (with concrete before/after numbers)?
 11. **Assumptions, risks & constraints:** What could cause users not to adopt this, or what budget/timeline/operational constraints apply?
+
+### Areas 7–11 to template mapping
+
+The final interview areas consolidate into `project-idea-template.md` §7–§10:
+
+| Interview area | Project-idea section |
+| :--- | :--- |
+| Area 7 — Data sensitivity & privacy | §7 — Integrations and data sensitivity |
+| Area 8 — Compliance & retention | §8 — Compliance |
+| Area 9 — Integrations & dependencies | §7 — Integrations and data sensitivity |
+| Area 10 — Success metrics | §9 — Success metrics |
+| Area 11 — Assumptions, risks & constraints | §10 — Assumptions, risks, and constraints |
 
 ## 3. Challenging Vague Claims
 

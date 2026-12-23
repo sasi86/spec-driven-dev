@@ -32,8 +32,16 @@ A 12-section `docs/prd.md` using the [PRD template](../../skills/sdd-prd/assets/
 python <plugin-dir>/skills/sdd-prd/scripts/validate_prd.py docs/prd.md
 ```
 
-- **`READY_FOR_ARCHITECTURE`:** All 12 sections exist in order, zero placeholders remain, `FR-#`/`NFR-#` IDs are unique and sequential, and `## 12. Gaps` is `None`. Ready for [`/sdd-architecture`](sdd-architecture.md).
-- **`HAS_OPEN_GAPS`:** Unspecified details are listed in `## 12. Gaps` for resolution.
+The validator reports one of these six `gate_status` values (independently of the overall `PASS`/`FAIL` result):
+
+- **`READY_FOR_ARCHITECTURE`:** `## 12. Gaps` contains only `None` (an optional trailing period and any letter case are accepted). When the rest of the document is valid, it is ready for [`/sdd-architecture`](sdd-architecture.md).
+- **`HAS_OPEN_GAPS`:** The Gaps section contains unresolved content.
+- **`MISSING_FILE`:** The requested PRD file does not exist.
+- **`EMPTY_FILE`:** The requested PRD file exists but is empty.
+- **`INVALID_GAPS`:** The Gaps section exists but has no content; write `None` or list unresolved gaps.
+- **`UNKNOWN`:** The validator could not find `## 12. Gaps` (and reports the missing required section as a validation error).
+
+Non-fatal quality findings are printed on indented lines prefixed with `WARN:`. A passing validation with warnings remains a `PASS` and includes the warning count in its first line; a failing validation prints any warnings after its `ERROR:` lines. Warnings cover missing metadata, missing Key User Journeys guidance for multiple stories, missing or incomplete `FR-#` traceability tags, and missing `FR-#` or `NFR-#` definitions.
 
 Optionally, on hosts supporting isolated subagents, you can request a **Goldfish Comprehension Review**—a zero-context subagent reads *only* `docs/prd.md` to catch ambiguities, untestable phrasing, or broken traceability references.
 
