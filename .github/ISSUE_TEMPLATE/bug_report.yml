@@ -1,0 +1,76 @@
+name: Bug Report
+description: Report a bug in a skill, prompt, template, or Python validator script.
+title: "bug: "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for reporting a bug! Please include enough detail so others can reproduce it quickly.
+
+  - type: dropdown
+    id: host
+    attributes:
+      label: Host agent
+      description: Which AI coding host were you using?
+      options:
+        - Antigravity
+        - Claude Code
+        - Cursor
+        - Codex
+        - Windsurf
+        - Cline
+        - Other
+    validations:
+      required: true
+
+  - type: dropdown
+    id: component
+    attributes:
+      label: Skill or validator involved
+      options:
+        - sdd-status
+        - sdd-discover
+        - sdd-prd
+        - sdd-architecture
+        - sdd-implement
+        - sdd-code-review
+        - Docs / templates
+        - Other
+    validations:
+      required: true
+
+  - type: input
+    id: environment
+    attributes:
+      label: Python version & OS
+      placeholder: e.g., Python 3.12, Windows 11 / macOS 15 / Ubuntu 24.04
+    validations:
+      required: true
+
+  - type: textarea
+    id: reproduction
+    attributes:
+      label: Steps to reproduce
+      description: What did you run or prompt, and what files were involved?
+      placeholder: |
+        1. Run `/sdd-prd` or `python skills/sdd-prd/scripts/validate_prd.py docs/prd.md`
+        2. ...
+    validations:
+      required: true
+
+  - type: textarea
+    id: expected_vs_actual
+    attributes:
+      label: Expected vs. actual behavior
+      placeholder: |
+        Expected: ...
+        Actual: ...
+    validations:
+      required: true
+
+  - type: textarea
+    id: validator_output
+    attributes:
+      label: Validator output / logs (optional)
+      render: text

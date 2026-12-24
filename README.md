@@ -13,6 +13,7 @@
   <a href="#quickstart">Quickstart</a> &ensp;·&ensp;
   <a href="docs/getting-started.md">Documentation</a> &ensp;·&ensp;
   <a href="docs/skills.md">Skills</a> &ensp;·&ensp;
+  <a href="ROADMAP.md">Roadmap</a> &ensp;·&ensp;
   <a href="CONTRIBUTING.md">Contributing</a> &ensp;·&ensp;
   <a href="LICENSE">License</a>
 </p>
@@ -208,7 +209,11 @@ See [Workflow & Quality Gates](docs/workflow.md#iterating-after-milestone-review
 
 ## Contribute
 
-Contributions are welcome! Read [CONTRIBUTING.md](CONTRIBUTING.md) for the repository layout, local validator checks, and PR guidelines, or open an issue on [GitHub Issues](https://github.com/sasi86/spec-driven-dev/issues).
+Contributions are welcome! Read [CONTRIBUTING.md](CONTRIBUTING.md) for the repository layout, local validator checks, and PR guidelines.
+
+- **New here?** Pick up a [`good first issue`](https://github.com/sasi86/spec-driven-dev/issues?q=is%3Aissue+is%3Aopen+label%3A%22good+first+issue%22).
+- **See what's next:** Check [ROADMAP.md](ROADMAP.md) (including the planned `/sdd-research` skill and multi-stack examples).
+- **Forked the repo?** Share your modifications or ideas in [GitHub Discussions](https://github.com/sasi86/spec-driven-dev/discussions) or open an issue on [GitHub Issues](https://github.com/sasi86/spec-driven-dev/issues).
 
 ## License
 

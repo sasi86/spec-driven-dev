@@ -1,0 +1,48 @@
+name: Feature Request
+description: Propose a new skill, validator check, template improvement, or workflow enhancement.
+title: "feat: "
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for sharing an idea! Check [`ROADMAP.md`](https://github.com/sasi86/spec-driven-dev/blob/main/ROADMAP.md) to see what's already planned.
+
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem or use case
+      description: What friction or gap did you run into?
+    validations:
+      required: true
+
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed solution
+      description: Describe how you'd like this to work (keeping validators zero-dependency and human gates intact).
+    validations:
+      required: true
+
+  - type: dropdown
+    id: stage
+    attributes:
+      label: Affected stage / skill
+      options:
+        - sdd-status
+        - sdd-discover
+        - sdd-prd
+        - sdd-architecture
+        - sdd-implement
+        - sdd-code-review
+        - New skill (e.g., sdd-research)
+        - Docs / examples
+        - Cross-cutting
+    validations:
+      required: true
+
+  - type: textarea
+    id: fork_link
+    attributes:
+      label: Already prototyped in a fork? (optional)
+      description: Link to your fork, branch, or discussion post if you've already experimented with this.

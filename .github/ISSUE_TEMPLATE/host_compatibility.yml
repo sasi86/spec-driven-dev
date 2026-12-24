@@ -1,0 +1,59 @@
+name: Host Compatibility Report
+description: Report setup results or compatibility findings for an Agent Skills host.
+title: "compat: "
+labels: ["documentation"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Help improve [`docs/harnesses.md`](https://github.com/sasi86/spec-driven-dev/blob/main/docs/harnesses.md) by sharing what works (and any quirks) on your AI coding host.
+
+  - type: dropdown
+    id: host
+    attributes:
+      label: Host agent
+      options:
+        - Antigravity
+        - Claude Code
+        - Cursor
+        - Codex
+        - Windsurf
+        - Cline
+        - Other
+    validations:
+      required: true
+
+  - type: input
+    id: host_version
+    attributes:
+      label: Host version & OS
+      placeholder: e.g., Codex CLI vX.Y, macOS 15
+    validations:
+      required: true
+
+  - type: input
+    id: install_path
+    attributes:
+      label: Install path used
+      placeholder: e.g., ~/.agents/skills/ or .agents/skills/
+    validations:
+      required: true
+
+  - type: checkboxes
+    id: capabilities
+    attributes:
+      label: Capabilities tested
+      options:
+        - label: Skill discovery / invocation works (`/sdd-*` or natural language)
+        - label: Python validator scripts run cleanly (`python skills/.../scripts/*.py`)
+        - label: Git Write Allowlist checks work (`validate_milestone.py verify`)
+        - label: Subagents work (Goldfish review / parallel `/sdd-code-review`)
+        - label: Sequential fallback works (no subagent support)
+
+  - type: textarea
+    id: notes
+    attributes:
+      label: Notes, quirks, or workarounds
+      description: Share anything future contributors or users on this host should know.
+    validations:
+      required: true

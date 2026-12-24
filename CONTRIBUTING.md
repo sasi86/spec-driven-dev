@@ -70,6 +70,14 @@ If you modify a template (`skills/*/assets/*.md`) or a validator (`skills/*/scri
 - **Preserve backward compatibility:** Existing projects may use `v1` PRDs without `[M#]` tags or `v2+` evolved specs—avoid breaking existing document conventions without a documented migration path.
 - **Keep docs in sync:** If you add a flag, template section, or gate status to a skill or validator, update the matching page in `docs/skills/` and `README.md`.
 
+## First-Time Contributors
+
+Looking for a concrete starting point?
+
+- Browse open [`good first issue`](https://github.com/sasi86/spec-driven-dev/issues?q=is%3Aissue+is%3Aopen+label%3A%22good+first+issue%22) tickets (host setup guides, multi-stack `examples/`, and validator unit tests).
+- Check [`ROADMAP.md`](ROADMAP.md) to see what is planned next (including `/sdd-research`).
+- If you forked the repo to tweak a skill or try a new host, share what you changed in [GitHub Discussions](https://github.com/sasi86/spec-driven-dev/discussions).
+
 ## Submitting Changes
 
 1. Fork the repository and create a topic branch (`feat/...`, `fix/...`, or `docs/...`).
